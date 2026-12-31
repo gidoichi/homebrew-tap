@@ -4,7 +4,7 @@ jobs:
   brew-install:
     runs-on: ubuntu-latest
     steps:
-      - uses: Homebrew/actions/setup-homebrew@ef0ccf4226288a267744fd91840750a0242756ea # main
+      - uses: Homebrew/actions/setup-homebrew@7cd5f286fe2cc98357930c0e4d294b1e0239d472 # main
       - name: brew install
         env:
           HOMEBREW_NO_INSTALL_FROM_API: "1"
